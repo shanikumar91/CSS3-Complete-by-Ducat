@@ -1,0 +1,39 @@
+div{
+    border: 2px solid;
+}
+.box1{
+    padding: 10px 20px 15px 25px;
+}
+.box2{
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+    padding-left: 40px;
+}
+.box3{
+    padding: 20px 50px;
+}
+h2{
+    border: 2px solid;
+    padding-top: 20px;
+    width: 35%;
+}
+.box4{
+    margin-bottom: 20px;
+}
+.box6{
+    margin-top: 20px;
+}
+.div1{
+    height: 100px;
+    width: 49%;
+    background-color: aqua;
+    margin-top: 30px;
+}
+.div2{
+    height: 100px;
+    width: 49%;
+    background-color: red;
+    margin-left: 45%;
+    margin-top: -104px;
+}

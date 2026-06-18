@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Queries</title>
+    <style>
+        .div1{
+            background-color: rosybrown;
+            width: 80%;
+            float: left;
+            text-align: center;
+        }
+        .div2{
+            background-color: lawngreen;
+            width: 20%;
+            float: right;
+            text-align: center;
+        }
+        @media (max-width:768px){
+            .div1{
+                width: 50%;
+            }
+            .div2{
+                width: 50%;
+            }
+        }
+        @media (max-width:240px){
+            .div1{
+                width: 100%;
+            }
+            .div2{
+                width: 100%;
+                background-color: black;
+                color: white;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="div1">
+        <h1>box 1</h1>
+    </div>
+    <div class="div2">
+        <h1>box 2</h1>
+    </div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid in CSS3</title>
+    <style>
+        .maincont{
+            width: 100%;
+            height: 300px;
+            background-color: darkgrey;
+            display: grid;
+            padding: 10px;
+            grid-template-rows: 80px 90px 100px 80px 90px;
+            grid-template-columns: repeat(5, 1fr);
+            /* align-items: center; */
+            row-gap: 50px;
+            column-gap: 10px;
+
+        }
+        .box{
+            /* height: 100px;
+            width: 100px; */
+            font-weight: 800;
+            text-align: center;
+            border: 2px solid;
+        }
+        .box1{
+            grid-column-start: 1;
+            grid-column-end: 4;
+        }
+        .box4{
+            grid-row-start: 2;
+            grid-row-end: 4;
+            grid-row: 2/4;
+        }
+        .box5{
+            grid-column: 2/4;
+        }
+        .box9{
+            grid-column: 1/4;
+        }
+        .box3{
+            grid-column: 2/4;
+        }
+    </style>
+</head>
+<body>
+    <div class="maincont">
+        <div class="box box1" style="background-color:green ;">Box 1</div>
+        <div class="box box2" style="background-color:yellow ;">Box 2</div>
+        <div class="box box3" style="background-color: red;">Box 3</div>
+        <div class="box box4" style="background-color:aqua ;">Box 4</div>
+        <div class="box box5" style="background-color:azure ;">Box 5</div>
+        <div class="box box6" style="background-color:bisque ;">Box 6</div>
+        <div class="box box7" style="background-color:blue ;">Box 7</div>
+        <div class="box box8" style="background-color:blueviolet ;">Box 8</div>
+        <div class="box box9" style="background-color:chocolate ;">Box 9</div>
+    </div>
+</body>
+</html>

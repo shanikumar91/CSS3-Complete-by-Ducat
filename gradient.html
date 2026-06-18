@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient</title>
+    <style>
+        .myDiv{
+            height: 625px;
+            width: 100%;
+            border: 2px solid;
+            /* background-image: linear-gradient(to right bottom, red, yellow, green,white,aqua, blue); */
+            /* background-image: repeating-linear-gradient(to right bottom, red, yellow, green,white,aqua, blue); */
+            /* background-image: radial-gradient(circle, red, yellow,white, green, blue,aqua); */
+            background-image: repeating-radial-gradient(red, yellow 10%, green 15%, blue 20% );
+            /* background-image: conic-gradient(red, yellow, green, blue, aqua); */
+        }
+        .div1{
+            height: 300px;
+            width: 300px;
+            background-color: coral;
+            border: 2px solid;
+            /* cursor: pointer; */
+            /* cursor: zoom-in; */
+            /* cursor: zoom-out; */
+            /* cursor: grab; */
+            /* cursor: grabbing; */
+            /* cursor: crosshair; */
+            /* cursor: auto; */
+            cursor: all-scroll;
+        }
+        img{
+            /* filter: blur(3px); */
+            filter: grayscale(100%);
+            /* black and white 100% */
+            /* filter: contrast(140%); */
+            /* filter: brightness(130%); */
+        }
+    </style>
+</head>
+<body>
+    <div class="myDiv"></div>
+    <div class="div1"></div>
+    <img src="apple.jpg" alt="Apple Image">
+</body>
+</html>

@@ -1,0 +1,46 @@
+.main-box{
+    height: 300px;
+    width: 100%;
+    border: 2px solid;
+}
+body{
+    height: 1000px;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    font-weight: 800;
+    border: 2px solid;
+    border-radius: 15px;
+    display: inline-block;
+}
+/* .box2{
+    top: 100px;
+    left: 40px;
+    position: static;
+} */
+
+ /* .box2{
+    top: 100px;
+    left: 40px;
+    position: relative;
+} */
+
+/* .box2{
+    top: 40px;
+    right: 50px;
+    position: absolute;
+} */
+
+/* .box2{
+    top: 40px;
+    right: 50px;
+    position: fixed;
+} */
+
+.box2{
+    top: 100px;
+    right: 50px;
+    position: sticky;
+}

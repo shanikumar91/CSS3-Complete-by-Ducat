@@ -1,0 +1,10 @@
+.mydiv{
+    height: 625px;
+    width: 100%;
+    border: 2px solid black;
+    background-image: url("mango.jpg"), url("apple.jpg"), url("papaya.jpg");
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 200px 200px;
+    background-position: top left, top center, top right;
+}

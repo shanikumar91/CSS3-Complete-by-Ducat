@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation in CSS3</title>
+    <style>
+        .myDiv{
+            width: 200px;
+            height: 200px;
+            border: 2px solid black;
+            animation-name: animate;
+            animation-duration: 3s;
+            animation-delay: 1s;
+            animation-timing-function: ease-in;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+
+        }
+        .myDiv:hover{
+            animation-play-state: paused;
+        }
+        @keyframes animate {
+            0%{
+                background-color: red;
+                border-radius: 0%;
+            }
+            25%{
+                background-color: yellow;
+                border-radius: 35%;
+            }
+            50%{
+                background-color: green;
+                border-radius: 50%;
+            }
+            75%{
+                background-color: black;
+                border-radius: 75%;
+            }
+            100%{
+                background-color: aqua;
+                border-radius: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="myDiv"></div>
+</body>
+</html>
